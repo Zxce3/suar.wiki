@@ -31,7 +31,7 @@ One admin, agents that can only report for their own server, and visitors who on
 - One admin, no roles.
 - A compromised server can send fake numbers for itself.
 - Monitors run from the dashboard host and can reach private networks.
-- No outside security audit has been done. The code is vibecoded (see [The Rust Experiment](The-Rust-Experiment)); review it before trusting it with anything important.
+- No outside security audit has been done. Review the code and the limits on this page before relying on Suar for anything important.
 
 ## Reporting a vulnerability
 

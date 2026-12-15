@@ -20,7 +20,7 @@
 - [FAQ](FAQ)
 
 **Project**
-- [The Rust Experiment](The-Rust-Experiment)
+- [Design Notes](Design-Notes)
 - [Project History](Project-History)
 - [Development](Development)
 - [Repository](https://github.com/Zxce3/suar)

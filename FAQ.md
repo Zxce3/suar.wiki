@@ -7,10 +7,7 @@ Yes. Dashboard, API, worker, agent and installer are all `suar`. The database is
 The v0.1.0 binaries are about 6.1 MB (x86_64), 5.5 MB (aarch64) and 5.2 MB (armv7).
 
 **Why rewrite SIMPEDA?**
-To experiment with Rust on a project whose behaviour we already knew. See [The Rust Experiment](The-Rust-Experiment).
-
-**Is it vibecoded?**
-Yes.
+To ship dashboard, API, worker, agent and installer as one static binary, starting from behaviour that was already well understood. See [Design Notes](Design-Notes).
 
 **Can I migrate from SIMPEDA?**
 Agents keep working (the report API is the same). PocketBase data is not imported.

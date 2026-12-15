@@ -1,12 +1,12 @@
-# The Rust Experiment
+# Design Notes
 
 ## Why this project exists
 
-We wanted to experiment with Rust, and to document what came of it. Rewriting [SIMPEDA](https://github.com/Zxce3/simpeda) was a good subject: it is small, we already knew how it should behave, and it has a bit of everything (HTTP server, database, background worker, Linux system metrics, security, a web UI).
+Suar is a Rust rewrite of [SIMPEDA](https://github.com/Zxce3/simpeda). The original is small, its behaviour was well understood, and it covers a broad set of concerns (HTTP server, database, background worker, Linux system metrics, security, a web UI).
 
-Suar is **vibecoded**: written with an AI coding agent from our goals and requirements. Read this page as notes from that experiment, not as advice from Rust experts.
+Suar was developed with an AI coding agent, working from written goals and requirements.
 
-## The rules of the experiment
+## Design constraints
 
 - One static binary with everything in it.
 - Keep SIMPEDA's behaviour: where the spec is silent, the PHP behaviour is the specification.
@@ -28,7 +28,7 @@ The full text is in [docs/spec.md](https://github.com/Zxce3/suar/blob/master/doc
 | Password reset | PocketBase CLI | `suar passwd` |
 | Login rate limit | left to the web server | built in |
 
-## Things we ran into
+## Implementation notes
 
 - **PHP's loose typing is part of the API.** To accept what the old app accepted (numeric strings, `"0"` as false, whole numbers without a fraction) Suar needed its own module, `loose.rs`.
 - **Differences found by porting.** A failed notification with no HTTP response was counted as delivered in PHP; unknown ids on delete answered 500. Suar changes these on purpose and lists them in the spec.
@@ -39,7 +39,7 @@ The full text is in [docs/spec.md](https://github.com/Zxce3/suar/blob/master/doc
 - **Redesigns drop features.** The UI rework silently lost the monitor response time chart; it was restored afterwards.
 - **Brittle tests rot quietly.** A page test recognised the server page by a function name that later appeared on two pages, and it failed until noticed.
 
-## Where it ended up
+## v0.1.0 in numbers
 
 - v0.1.0: about 6.1 MB (x86_64), 5.5 MB (aarch64), 5.2 MB (armv7).
 - Roughly 5,400 lines of Rust in `src/` and `tests/`, plus CSS and JavaScript.
@@ -52,6 +52,6 @@ The full text is in [docs/spec.md](https://github.com/Zxce3/suar/blob/master/doc
 - No performance comparison with SIMPEDA was measured.
 - No outside security review.
 
-## Ideas for next experiments
+## Possible future work
 
 These are open ideas, not promises: run the ARM builds on real hardware, measure memory and CPU against SIMPEDA, and flag over-limit servers on the public page without revealing thresholds.

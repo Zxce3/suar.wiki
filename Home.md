@@ -6,7 +6,7 @@
 
 **Server Uptime, Alerts and Resources.** One binary, every server in sight.
 
-Self-hosted server monitoring in a single static binary. Suar is a Rust rewrite of [SIMPEDA](https://github.com/Zxce3/simpeda), inspired by [Nezha](https://github.com/nezhahq/nezha). We built it to experiment with Rust, and this wiki records that too: see [The Rust Experiment](The-Rust-Experiment).
+Self-hosted server monitoring in a single static binary. Suar is a Rust rewrite of [SIMPEDA](https://github.com/Zxce3/simpeda), inspired by [Nezha](https://github.com/nezhahq/nezha). Design decisions are recorded in [Design Notes](Design-Notes).
 
 ![Dashboard](https://raw.githubusercontent.com/Zxce3/suar/master/docs/img/dashboard.jpg)
 
@@ -24,7 +24,7 @@ Self-hosted server monitoring in a single static binary. Suar is a Rust rewrite 
 | Look up a command or endpoint | [CLI Reference](CLI-Reference), [API Reference](API-Reference) |
 | Understand how it works | [Architecture](Architecture), [Security](Security) |
 | Fix a problem | [Troubleshooting](Troubleshooting), [FAQ](FAQ) |
-| Know why it exists and what we learned | [The Rust Experiment](The-Rust-Experiment) |
+| Understand the design and its limits | [Design Notes](Design-Notes) |
 | Work on the code | [Development](Development) |
 
 ## At a glance
