@@ -25,4 +25,4 @@ flowchart LR
 | Look | [UI audit](https://github.com/Zxce3/suar/blob/master/docs/ui-audit.md), new identity, problems first, `suar passwd`, browser checks |
 | Publish | Repository made public, v0.1.0 released |
 
-Before and after screenshots are in [docs/ui](https://github.com/Zxce3/suar/tree/master/docs/ui).
+Before and after screenshots are in [docs/ui](https://github.com/Zxce3/suar/tree/master/docs/ui). The details are in the [commit history](https://github.com/Zxce3/suar/commits/master), where each commit says why it was made.
